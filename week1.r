@@ -1,5 +1,7 @@
 library(sf)
 library(tidyverse)
+# week 1 practical
+
 shape <- st_read("/Users/sicily/Documents/CASA/GIS/week1/statsnz-territorial-authority-2018-generalised-SHP/territorial-authority-2018-generalised.shp")
 summary(shape)
 plot(shape)
